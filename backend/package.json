@@ -1,5 +1,12 @@
 {
-  "dependencies": {
-    "express": "^5.1.0"
-  }
+  "name": "todo-backend",
+  "version": "1.0.0",
+  "description": "this is a simple todo app that lets it's user to create todo, view todo and mark todo as done",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
 }
